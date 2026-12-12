@@ -242,3 +242,23 @@ DAA-Assignment/
 │
 └── README.md
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/p21044804-debug/DAA-Assignment/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/p21044804-debug/DAA-Assignment/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/p21044804-debug/DAA-Assignment/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/p21044804-debug/DAA-Assignment/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+<!---LeetCode Topics End-->
