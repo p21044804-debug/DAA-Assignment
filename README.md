@@ -252,6 +252,7 @@ DAA-Assignment/
 ## Math
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/p21044804-debug/DAA-Assignment/tree/master/0258-add-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/p21044804-debug/DAA-Assignment/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -261,4 +262,12 @@ DAA-Assignment/
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/p21044804-debug/DAA-Assignment/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/p21044804-debug/DAA-Assignment/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/p21044804-debug/DAA-Assignment/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
